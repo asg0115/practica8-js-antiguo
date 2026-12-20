@@ -1,0 +1,73 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #e6e8f4;
+}
+
+nav {
+    background: white;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+nav a {
+    color: #333;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Zona donde se hace clic. Su color cambia según el estado */
+#zona {
+    height: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    cursor: pointer;
+    user-select: none;
+    transition: background 0.2s;
+}
+
+#zona h1 {
+    font-size: 50px;
+    margin: 10px;
+}
+
+#zona p {
+    font-size: 20px;
+    margin: 5px;
+}
+
+#icono {
+    font-size: 70px;
+}
+
+/* Estados */
+.inicio    { background: #2b87d1; }
+.esperando { background: #2c3e50; }
+.pulsa     { background: #72ce26; }
+.resultado { background: #2b87d1; }
+.pronto    { background: #e67e22; }
+
+/* Lista de últimos tiempos */
+#historial {
+    max-width: 500px;
+    margin: 30px auto;
+    background: white;
+    border-radius: 10px;
+    padding: 15px 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+#historial h2 {
+    margin-top: 0;
+}
+
+#tiempos li {
+    font-size: 18px;
+    margin: 4px 0;
+}

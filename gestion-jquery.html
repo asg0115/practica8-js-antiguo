@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de elementos - jQuery</title>
+    <link rel="stylesheet" href="css/gestion.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <header>
+        <h1>⚽ Cristiano vs Messi</h1>
+        <p>Gestión de elementos con jQuery · <a href="index.html">Volver al inicio</a></p>
+    </header>
+
+    <main>
+        <form id="formulario">
+            <h2>Formulario</h2>
+            <label for="color">Selecciona un color:</label>
+            <input type="color" id="color" value="#1e8449">
+            <button type="button" id="cambiarColor">Cambiar color de fondo</button>
+            <button type="button" id="anadir">Añadir más elementos</button>
+            <button type="button" id="resetear">Resetear</button>
+        </form>
+
+        <h2>Elementos</h2>
+        <div id="elementos"></div>
+    </main>
+
+    <script src="js/gestion-jquery.js"></script>
+</body>
+</html>
